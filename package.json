@@ -4,11 +4,10 @@
   "description": "OpenCSS is a lightweight and versatile CSS utility library designed to streamline your web development process. With OpenCSS, you can easily manage and apply styles to your HTML elements, helping you create modern and responsive web interfaces.",
   "private": true,
   "scripts": {
-    "build": "webpack --mode=production",
-    "build:dev": "webpack --mode=development",
-    "build:bun --dev": " npx webpack --config webpack.dev.ts",
-    "build:bun --prod": "npx webpack --config webpack.prod.ts"
-
+    "build": "node init && webpack --mode=production",
+    "build:dev": "node init && webpack --mode=development",
+    "build:bun --dev": "node init && npx webpack --config webpack.dev.ts",
+    "build:bun --prod": "node init && npx webpack --config webpack.prod.ts"
   },
   "bin": {
     "opencss": "bin/opencss-init.ts"
@@ -53,7 +52,7 @@
     "mini-css-extract-plugin": "^2.7.6",
     "node-sass": "^9.0.0",
     "postcss": "^8.4.32",
-    "postcss-loader": "^7.3.3",
+    "postcss-loader": "^8.1.1",
     "sass": "^1.69.5",
     "sass-loader": "^13.3.2",
     "style-loader": "^3.3.3",
